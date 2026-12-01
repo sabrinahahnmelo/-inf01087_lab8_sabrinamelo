@@ -1,0 +1,5 @@
+Prompts
+1. "Explique-me o conceito de grafos na computação."
+2. “Explique-me o conceito de grafos na Computação. Devolva em formato de pdf com poucas páginas, como se fosse um material didático de graduação (o público alvo são alunos graduandos de Ciência da Computação). Explique cada parte com clareza, de forma direta, mas aprofundada.”
+3. “Gere um código curto que utilize grafos para uma universidade.”
+4. “Gere um código curto que utilize grafos para uma universidade. O grafo representa a circulação na universidade, tendo como vértices os locais e arestas as conexões. Segue anexo um mapa da universidade (campus do vale da UFRGS). O código deve estar em C. Explique o código de forma resumida, apenas com os pontos principais. Caso as entradas não estejam, dentro das localizações possíveis, informe na tela isso e solicite novas entradas. Exemplo de entrada: (Origem) 43121 e (Destino) 43123. Saída: 43121 -> 43122 -> 43123.”
